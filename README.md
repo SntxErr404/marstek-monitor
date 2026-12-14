@@ -23,7 +23,7 @@ See when the battery charged, how much power the backup output supplied and how 
 | **LAN** · Modbus TCP (recommended) | TCP 502 | Power, charge, cycles, 16 cell voltages, temperatures and faults | 5 s |
 | **Wi-Fi** · Local API | UDP 30000 | Charge, power and energy counters, battery temperature and health | 10 s for power and charge, 30 s for battery details |
 
-The buttons select how the app talks to the station. A PC on Wi-Fi can use **LAN** if Modbus TCP is reachable. For **Wi-Fi** mode, enable Local API on the station and match its UDP port. Discovery also checks port 30001.
+The buttons select how the app talks to the station. A PC on Wi-Fi can use **LAN** if Modbus TCP is reachable. For **Wi-Fi** mode, enable Local API on the station and match its UDP port.
 
 ## Read the charts and keep a history
 
